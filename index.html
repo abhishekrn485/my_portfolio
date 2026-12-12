@@ -1,0 +1,775 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+    
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101827;
+    color: white;
+}
+
+
+/* NAVIGATION BAR */
+
+header {
+    background: #182438;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
+}
+
+.logo span {
+    color: #c7a6f5;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c7a6f5;
+}
+
+
+/* HOME SECTION */
+
+.home {
+    min-height: 90vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 10%;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 650px;
+}
+
+.welcome {
+    color: #c7a6f5;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.home-content h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.home-content h1 span {
+    color: #c7a6f5;
+}
+
+.home-content h2 {
+    font-size: 22px;
+    color: #9adbc1;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    color: #b7c0d0;
+    line-height: 1.9;
+}
+
+.home-buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #c7a6f5;
+    color: #101827;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    background: #9adbc1;
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #c7a6f5;
+    color: white;
+}
+
+
+/* PROFILE */
+
+.profile-box {
+    text-align: center;
+    padding: 35px;
+    background: #182438;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    min-width: 260px;
+}
+
+.profile-circle {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #c7a6f5, #9adbc1);
+    margin: auto auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #101827;
+    font-size: 70px;
+    font-weight: 800;
+}
+
+.profile-box p {
+    color: #9daabd;
+    margin-top: 8px;
+}
+
+
+/* COMMON SECTION */
+
+.section {
+    padding: 85px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: #c7a6f5;
+}
+
+
+/* ABOUT SECTION */
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 30px;
+}
+
+.about-text,
+.personal-details {
+    background: #182438;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.about-text h3,
+.personal-details h3 {
+    color: #9adbc1;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #b7c0d0;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.personal-details p {
+    color: #b7c0d0;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.personal-details strong {
+    color: #c7a6f5;
+}
+
+
+/* EDUCATION SECTION */
+
+.education {
+    background: #182438;
+}
+
+.education-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.education-card {
+    background: #25334b;
+    padding: 30px;
+    border-radius: 15px;
+    border-bottom: 4px solid #c7a6f5;
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-8px);
+}
+
+.education-card h3 {
+    color: #9adbc1;
+    margin-bottom: 18px;
+}
+
+.education-card p {
+    color: #b7c0d0;
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+
+/* SKILLS SECTION */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    padding: 25px;
+    background: #182438;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    background: #25334b;
+    transform: translateY(-5px);
+}
+
+.skill-card h3 {
+    color: #c7a6f5;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #b7c0d0;
+    font-size: 13px;
+}
+
+
+/* HOBBIES SECTION */
+
+.hobbies {
+    background: #182438;
+}
+
+.hobbies-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.hobby-card {
+    background: #25334b;
+    padding: 25px 15px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.hobby-card:hover {
+    transform: translateY(-7px);
+}
+
+.hobby-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hobby-card h3 {
+    color: #9adbc1;
+    margin-bottom: 10px;
+}
+
+.hobby-card p {
+    font-size: 13px;
+    color: #b7c0d0;
+}
+
+
+/* PROJECTS SECTION */
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: #182438;
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 4px solid #c7a6f5;
+}
+
+.project-card h3 {
+    color: #9adbc1;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #b7c0d0;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.project-card span {
+    color: #c7a6f5;
+    font-size: 13px;
+}
+
+
+/* CONTACT SECTION */
+
+.contact {
+    background: #182438;
+    text-align: center;
+}
+
+.contact-description {
+    color: #b7c0d0;
+    margin-bottom: 30px;
+}
+
+.contact-details {
+    max-width: 550px;
+    margin: auto;
+    background: #25334b;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.contact-details p {
+    margin: 15px 0;
+    color: #b7c0d0;
+}
+
+.contact-details strong {
+    color: #9adbc1;
+}
+
+.contact-details a {
+    color: #c7a6f5;
+    text-decoration: none;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #101827;
+    color: #9daabd;
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    .education-container,
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hobbies-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .home-content h1 {
+        font-size: 34px;
+    }
+
+    .home-content h2 {
+        font-size: 18px;
+    }
+
+    .education-container,
+    .skills-container,
+    .hobbies-container,
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .home {
+        padding: 50px 6%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">My<span>Portfolio.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+
+        <div class="home-content">
+
+            <p class="welcome">WELCOME TO MY PERSONAL WEBSITE</p>
+
+            <h1>Hello, I'm <span>Abhishek</span></h1>
+
+            <h2>Engineering Student | Future Developer</h2>
+
+            <p>
+                I am a Computer Science and Data Science engineering student
+                passionate about technology, programming, fitness and innovation.
+                I enjoy learning new things and solving real-world problems.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#about" class="btn">About Me</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+
+        </div>
+
+        <div class="profile-box">
+            <div class="profile-circle">
+                <span>A</span>
+            </div>
+            <h2>Abhishek</h2>
+            <p>Engineering Student</p>
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="section">
+
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-container">
+
+            <div class="about-text">
+
+                <h3>Who Am I?</h3>
+
+                <p>
+                    My name is Abhishek. I am an engineering student
+                    pursuing Computer Science and Engineering with
+                    Data Science.
+                </p>
+
+                <p>
+                    I am interested in programming, technology,
+                    artificial intelligence, data science and
+                    problem-solving.
+                </p>
+
+                <p>
+                    I believe in continuous learning, self-improvement
+                    and developing practical skills that help me
+                    achieve my goals.
+                </p>
+
+            </div>
+
+            <div class="personal-details">
+
+                <h3>Personal Information</h3>
+
+                <p><strong>Name:</strong> Abhishek</p>
+                <p><strong>Profession:</strong> Student</p>
+                <p><strong>Branch:</strong> CSE - Data Science</p>
+                <p><strong>Country:</strong> India</p>
+                <p><strong>Languages:</strong> English, Hindi, Kannada</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Education Section -->
+    <section id="education" class="section education">
+
+        <h2 class="section-title">My <span>Education</span></h2>
+
+        <div class="education-container">
+
+            <div class="education-card">
+                <h3>Engineering</h3>
+                <p>Computer Science and Engineering (Data Science)</p>
+                <p>College: Your College Name</p>
+                <p>Year: Currently Pursuing</p>
+            </div>
+
+            <div class="education-card">
+                <h3>Pre-University</h3>
+                <p>Science Stream</p>
+                <p>College: Your PUC College Name</p>
+                <p>Completed</p>
+            </div>
+
+            <div class="education-card">
+                <h3>School Education</h3>
+                <p>Secondary School Education</p>
+                <p>School: Your School Name</p>
+                <p>Completed</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Web page structure and development.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Website styling and responsive design.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Java</h3>
+                <p>Object-oriented programming.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Programming and problem-solving.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Communication</h3>
+                <p>Teamwork and communication skills.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Leadership</h3>
+                <p>Team management and decision-making.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="section hobbies">
+
+        <h2 class="section-title">My <span>Hobbies</span></h2>
+
+        <div class="hobbies-container">
+
+            <div class="hobby-card">
+                <div class="hobby-icon">💻</div>
+                <h3>Coding</h3>
+                <p>Exploring programming and new technologies.</p>
+            </div>
+
+            <div class="hobby-card">
+                <div class="hobby-icon">🏋️</div>
+                <h3>Fitness</h3>
+                <p>Gym, bodybuilding and physical development.</p>
+            </div>
+
+            <div class="hobby-card">
+                <div class="hobby-icon">📈</div>
+                <h3>Trading</h3>
+                <p>Learning about financial markets and investments.</p>
+            </div>
+
+            <div class="hobby-card">
+                <div class="hobby-icon">✈️</div>
+                <h3>Travelling</h3>
+                <p>Exploring new places and experiences.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Course Registration System</h3>
+                <p>
+                    A student course registration and enrollment
+                    management system.
+                </p>
+                <span>Java | HTML | CSS | MySQL</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A personal website to showcase my information,
+                    education, skills and interests.
+                </p>
+                <span>HTML | CSS</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <p class="contact-description">
+            Feel free to contact me for collaboration,
+            projects or professional opportunities.
+        </p>
+
+        <div class="contact-details">
+
+            <p><strong>Email:</strong> abhishekrn485@gmail.com</p>
+
+            <p><strong>Location:</strong> India</p>
+
+            <p><strong>LinkedIn:</strong>
+                <a href="#">My LinkedIn Profile</a>
+            </p>
+
+            <p><strong>GitHub:</strong>
+                <a href="#">abhishekrn4</a>
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Abhishek | Personal Portfolio</p>
+
+        <p>Designed with HTML and CSS</p>
+
+    </footer>
+
+</body>
+</html>
